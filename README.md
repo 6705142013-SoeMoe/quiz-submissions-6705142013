@@ -10,7 +10,7 @@
 | lab12_server_os_exercises.pdf | New submission |
 | Lab_13.pdf | New submission |
 | LAB1_6705142013.pdf | Resubmission |
-| Lab 2 - DHCP Server Setup | Graded |
+| Lab 2 dhcp_submission_6705142013.txt | Graded |
 
 ## NFS Lab
 
